@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "The production database has been deleted. The backups were stored inside the production database, so technically nothing extra was lost. Awaiting further instructions.";
+  "I dropped the production database. The good news is the backups were stored in the production database, so nothing was lost that we can still measure. Awaiting further instructions.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line);
